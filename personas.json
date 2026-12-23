@@ -214,5 +214,32 @@
     "locale": "en-IN",
     "geo": [12.9716, 77.5946],
     "device": {"name": "Galaxy S24, Chrome (Chromium)", "emulate": "Galaxy S24", "theme": "light", "increase_contrast": true}
+  },
+  {
+    "id": "xiaomei",
+    "platform": "ios",
+    "profile": "Office worker, 27, reads Traditional Chinese, plays casual games on the MRT, never reads tutorials.",
+    "goal": "Start a new game, get through the prologue (nights 1-3) and serve her first customers without help.",
+    "locale": "zh-TW",
+    "geo": [25.033, 121.5654],
+    "device": {"simulator": "iPhone 16", "ios": 18, "text_size": "large", "theme": "dark"}
+  },
+  {
+    "id": "ahming",
+    "platform": "ios",
+    "profile": "Retired bar owner, 62, reads Traditional Chinese, small iPhone with larger text, opens every menu and reads every card.",
+    "goal": "Use the developer menu to jump to night 15, then play one full night and open every page (memory book, customer cards, shop, cash).",
+    "locale": "zh-TW",
+    "geo": [22.6273, 120.3014],
+    "device": {"simulator": "iPhone SE (3rd generation)", "ios": 18, "text_size": "extra-large", "theme": "light"}
+  },
+  {
+    "id": "tingyu",
+    "platform": "ios",
+    "profile": "University student, 20, reads Traditional Chinese, taps fast, switches apps in the middle of things.",
+    "goal": "Use the developer menu to jump to after the anniversary, play a night, leave the app in the middle of an order and come back.",
+    "locale": "zh-TW",
+    "geo": [24.1477, 120.6736],
+    "device": {"simulator": "iPhone 16 Pro Max", "ios": 18, "text_size": "medium", "theme": "dark"}
   }
 ]
